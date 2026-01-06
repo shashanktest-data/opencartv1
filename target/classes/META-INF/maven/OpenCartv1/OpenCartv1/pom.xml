@@ -26,7 +26,7 @@
             <version>3.2.5</version>
             <configuration>
             <suiteXmlFiles>
-                    <suiteXmlFile>master.xml</suiteXmlFile>
+                    <suiteXmlFile>grouping.xml</suiteXmlFile>
                 </suiteXmlFiles>
                 <testFailureIgnore>false</testFailureIgnore>
             </configuration>
