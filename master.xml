@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<groups>
+<run>
+<include name="Regression"></include>
+<exclude name="Sanity"></exclude>
+</run>
+</groups>
+<listeners>
+<listener class-name="utility.extentreportmanager"></listener>
+</listeners>
+  <test name="chrometest">
+  <parameter name="browser" value="Chrome"/>
+  <parameter name="os" value="windows"/>
+    <classes>
+      <class name="tests.AccountRegistrationTest"/>
+       <class name="tests.LoginPageTest"/>
+        <class name="tests.MyAccountPageTest"/>
+         <class name="tests.LoginPageTestDDT"/>
+    </classes>
+  </test> <!-- Test -->
+ 
+</suite> <!-- Suite -->

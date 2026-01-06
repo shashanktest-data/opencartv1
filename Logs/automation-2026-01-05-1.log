@@ -1,0 +1,133 @@
+2026-01-05 15:10:33 [main] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-05 15:10:33 [main] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-05 15:10:33 [main] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-05 15:10:33 [main] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-05 15:10:36 [main] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-05 15:10:37 [main] INFO  tests.AccountRegistrationTest - Account registration test cases verified
+2026-01-05 15:10:37 [main] INFO  tests.AccountRegistrationTest - Account registration test case execution fincished
+2026-01-05 16:01:54 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution started******
+2026-01-05 16:28:37 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution started******
+2026-01-05 16:28:37 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution finished******
+2026-01-05 16:33:44 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution started******
+2026-01-05 16:33:44 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution finished******
+2026-01-05 16:42:33 [main] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-05 16:42:33 [main] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-05 16:42:34 [main] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-05 16:42:34 [main] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-05 16:42:36 [main] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-05 16:42:36 [main] INFO  tests.AccountRegistrationTest - Account registration test cases verified
+2026-01-05 16:42:36 [main] INFO  tests.AccountRegistrationTest - Account registration test case execution fincished
+2026-01-05 16:44:31 [main] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-05 16:44:31 [main] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-05 16:44:31 [main] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-05 16:44:31 [main] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-05 16:44:32 [main] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-05 16:44:33 [main] INFO  tests.AccountRegistrationTest - Account registration test cases verified
+2026-01-05 16:44:33 [main] INFO  tests.AccountRegistrationTest - Account registration test case execution fincished
+2026-01-05 16:44:48 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution started******
+2026-01-05 16:44:49 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution finished******
+2026-01-05 17:09:00 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-01-05 17:09:00 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-01-05 17:09:00 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-01-05 17:11:36 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-01-05 17:11:36 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-01-05 17:11:36 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-01-05 17:12:07 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-01-05 17:12:07 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-01-05 17:12:07 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-01-05 17:12:37 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-01-05 17:12:37 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-01-05 17:12:37 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-01-05 17:16:49 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-01-05 17:16:49 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-01-05 17:16:49 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-01-05 17:19:06 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-01-05 17:19:06 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-01-05 17:19:06 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-01-05 17:20:37 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-01-05 17:20:37 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-01-05 17:20:37 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-01-05 17:21:18 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-01-05 17:21:18 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-01-05 17:21:18 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-01-05 18:02:16 [main] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-05 18:02:18 [main] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-05 18:02:19 [main] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-05 18:02:19 [main] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-05 18:02:26 [main] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-05 18:02:26 [main] INFO  tests.AccountRegistrationTest - Account registration test cases verified
+2026-01-05 18:02:26 [main] INFO  tests.AccountRegistrationTest - Account registration test case execution fincished
+2026-01-05 18:02:33 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 18:02:36 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-05 18:02:36 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 18:02:37 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-05 18:02:44 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution started******
+2026-01-05 18:02:44 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution finished******
+2026-01-05 18:02:50 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-01-05 18:02:50 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-01-05 18:02:50 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-01-05 18:02:52 [main] INFO  tests.LoginPageTestDDT - verifyLoginUsingDDT test started
+2026-01-05 18:02:54 [main] INFO  tests.LoginPageTestDDT - verifyLoginUsingDDT test finished
+2026-01-05 18:02:54 [main] INFO  tests.LoginPageTestDDT - verifyLoginUsingDDT test started
+2026-01-05 18:02:56 [main] INFO  tests.LoginPageTestDDT - verifyLoginUsingDDT test finished
+2026-01-05 18:02:56 [main] INFO  tests.LoginPageTestDDT - verifyLoginUsingDDT test started
+2026-01-05 18:02:57 [main] INFO  tests.LoginPageTestDDT - verifyLoginUsingDDT test finished
+2026-01-05 18:02:57 [main] INFO  tests.LoginPageTestDDT - verifyLoginUsingDDT test started
+2026-01-05 18:02:58 [main] ERROR tests.LoginPageTestDDT - test failed
+2026-01-05 18:07:48 [main] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-05 18:07:49 [main] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-05 18:07:49 [main] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-05 18:07:49 [main] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-05 18:07:51 [main] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-05 18:07:51 [main] INFO  tests.AccountRegistrationTest - Account registration test cases verified
+2026-01-05 18:07:51 [main] INFO  tests.AccountRegistrationTest - Account registration test case execution fincished
+2026-01-05 18:14:39 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 18:14:42 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-05 18:14:42 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 18:14:43 [main] ERROR tests.LoginPageTest - Test Failed
+2026-01-05 18:15:22 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 18:15:25 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-05 18:15:25 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 18:15:25 [main] ERROR tests.LoginPageTest - Test Failed
+2026-01-05 18:17:46 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 18:17:49 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-05 18:17:49 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 18:17:49 [main] ERROR tests.LoginPageTest - Test Failed
+2026-01-05 18:17:57 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution started******
+2026-01-05 18:17:57 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution finished******
+2026-01-05 18:18:52 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 18:18:54 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-05 18:18:54 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 18:18:55 [main] ERROR tests.LoginPageTest - Test Failed
+2026-01-05 18:19:00 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution started******
+2026-01-05 18:19:00 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution finished******
+2026-01-05 22:32:53 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution started******
+2026-01-05 22:32:53 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution finished******
+2026-01-05 22:33:17 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution started******
+2026-01-05 22:33:17 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution finished******
+2026-01-05 22:33:48 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution started******
+2026-01-05 22:33:48 [main] INFO  tests.MyAccountPageTest - ****Verify my account page title test case execution finished******
+2026-01-05 22:59:00 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 22:59:05 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-05 22:59:05 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 22:59:07 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-05 23:16:17 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 23:16:28 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-05 23:16:28 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 23:16:29 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-05 23:35:55 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 23:36:01 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-05 23:36:01 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 23:36:02 [main] ERROR tests.LoginPageTest - Test Failed
+2026-01-05 23:44:00 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 23:44:06 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-05 23:44:06 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 23:44:07 [main] ERROR tests.LoginPageTest - Test Failed
+2026-01-05 23:51:15 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 23:51:18 [main] ERROR tests.LoginPageTest - Test Failed
+2026-01-05 23:51:57 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 23:52:00 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-05 23:52:00 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 23:52:01 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-05 23:52:24 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-05 23:52:26 [main] INFO  tests.LoginPageTest - ************verify login test finished************

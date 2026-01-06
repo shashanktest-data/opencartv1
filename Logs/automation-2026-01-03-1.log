@@ -1,0 +1,52 @@
+2026-01-03 17:30:46 [main] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-03 17:30:46 [main] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-03 17:30:47 [main] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-03 17:30:47 [main] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-03 17:30:55 [main] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-03 17:35:02 [main] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-03 17:35:02 [main] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-03 17:35:04 [main] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-03 17:35:04 [main] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-03 17:35:07 [main] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-03 17:35:07 [main] ERROR tests.AccountRegistrationTest - Tset Failed...
+2026-01-03 17:44:24 [main] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-03 17:44:24 [main] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-03 17:44:25 [main] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-03 17:44:25 [main] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-03 17:44:26 [main] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-03 17:44:26 [main] INFO  tests.AccountRegistrationTest - Account registration test cases verified
+2026-01-03 17:44:26 [main] INFO  tests.AccountRegistrationTest - Account registration test case execution fincished
+2026-01-03 17:45:04 [main] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-03 17:45:05 [main] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-03 17:45:06 [main] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-03 17:45:06 [main] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-03 17:45:07 [main] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-03 17:45:07 [main] ERROR tests.AccountRegistrationTest - Test Failed...
+2026-01-03 17:47:07 [main] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-03 17:47:07 [main] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-03 17:47:08 [main] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-03 17:47:08 [main] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-03 17:47:09 [main] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-03 17:47:09 [main] INFO  tests.AccountRegistrationTest - Account registration test cases verified
+2026-01-03 17:47:09 [main] INFO  tests.AccountRegistrationTest - Account registration test case execution fincished
+2026-01-03 17:53:51 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-03 17:53:59 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-03 17:54:00 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-03 17:54:00 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-03 17:54:02 [TestNG-tests-3] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-03 17:54:03 [TestNG-tests-3] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-03 17:54:04 [TestNG-tests-3] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-03 17:54:04 [TestNG-tests-3] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-03 17:54:08 [TestNG-tests-3] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-03 17:54:08 [TestNG-tests-3] INFO  tests.AccountRegistrationTest - Account registration test cases verified
+2026-01-03 17:54:08 [TestNG-tests-3] INFO  tests.AccountRegistrationTest - Account registration test case execution fincished
+2026-01-03 17:55:42 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-03 17:55:42 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - Account registration test cases verified
+2026-01-03 17:55:42 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - Account registration test case execution fincished
+2026-01-03 18:01:57 [main] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-03 18:01:57 [main] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-03 18:01:57 [main] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-03 18:01:57 [main] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-03 18:01:59 [main] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-03 18:01:59 [main] INFO  tests.AccountRegistrationTest - Account registration test cases verified
+2026-01-03 18:01:59 [main] INFO  tests.AccountRegistrationTest - Account registration test case execution fincished

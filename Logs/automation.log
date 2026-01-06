@@ -1,0 +1,57 @@
+2026-01-06 00:01:34 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 00:02:36 [main] ERROR tests.LoginPageTest - Test Failed
+2026-01-06 00:02:36 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 00:02:36 [main] ERROR tests.LoginPageTest - Test Failed
+2026-01-06 00:05:07 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-06 00:05:07 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-06 00:05:07 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-06 00:05:07 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-06 00:05:09 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-06 00:05:09 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - Account registration test cases verified
+2026-01-06 00:05:09 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - Account registration test case execution fincished
+2026-01-06 00:15:16 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-06 00:15:16 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-06 00:15:17 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-06 00:15:17 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-06 00:15:30 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-06 00:15:31 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - Account registration test cases verified
+2026-01-06 00:15:31 [TestNG-tests-1] INFO  tests.AccountRegistrationTest - Account registration test case execution fincished
+2026-01-06 00:16:09 [TestNG-tests-2] INFO  tests.AccountRegistrationTest - ********Account registration test case execution started********
+2026-01-06 00:16:12 [TestNG-tests-2] INFO  tests.AccountRegistrationTest - ********Clicked on my account link********
+2026-01-06 00:16:14 [TestNG-tests-2] INFO  tests.AccountRegistrationTest - ********Clicked on register link********
+2026-01-06 00:16:14 [TestNG-tests-2] INFO  tests.AccountRegistrationTest - Providing Customer Details
+2026-01-06 00:16:18 [TestNG-tests-2] INFO  tests.AccountRegistrationTest - validating expected success message
+2026-01-06 00:16:18 [TestNG-tests-2] INFO  tests.AccountRegistrationTest - Account registration test cases verified
+2026-01-06 00:16:18 [TestNG-tests-2] INFO  tests.AccountRegistrationTest - Account registration test case execution fincished
+2026-01-06 00:25:39 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 00:25:45 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 00:25:45 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 00:25:48 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 10:41:40 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 10:42:42 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 10:42:42 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 10:42:43 [main] ERROR tests.LoginPageTest - Test Failed
+2026-01-06 10:44:31 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 10:44:33 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 10:44:33 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 10:44:35 [main] ERROR tests.LoginPageTest - Test Failed
+2026-01-06 10:49:37 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 10:50:10 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 10:50:10 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 10:50:12 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 10:53:57 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 10:54:01 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 10:54:01 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 10:54:03 [main] ERROR tests.LoginPageTest - Test Failed
+2026-01-06 10:55:38 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 10:56:14 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 10:56:14 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 10:56:15 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 11:00:31 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 11:00:49 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 11:00:49 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 11:00:49 [main] ERROR tests.LoginPageTest - Test Failed
+2026-01-06 11:04:16 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 11:04:55 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 11:04:55 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 11:04:56 [main] INFO  tests.LoginPageTest - ************verify login test finished************
