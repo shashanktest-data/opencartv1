@@ -55,3 +55,15 @@
 2026-01-06 11:04:55 [main] INFO  tests.LoginPageTest - ************verify login test finished************
 2026-01-06 11:04:55 [main] INFO  tests.LoginPageTest - ************verify login test started************
 2026-01-06 11:04:56 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 15:52:09 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 15:52:15 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 15:52:15 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 15:52:16 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 15:55:04 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 15:55:08 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 15:55:08 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 15:55:09 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 15:57:43 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 15:57:45 [main] INFO  tests.LoginPageTest - ************verify login test finished************
+2026-01-06 15:57:45 [main] INFO  tests.LoginPageTest - ************verify login test started************
+2026-01-06 15:57:46 [main] ERROR tests.LoginPageTest - Test Failed
